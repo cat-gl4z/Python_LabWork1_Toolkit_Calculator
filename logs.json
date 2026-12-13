@@ -1,0 +1,26 @@
+[
+    {
+        "expression": "2 + 3 * 4",
+        "result": "14"
+    },
+    {
+        "expression": "2 ++ 3 * 4",
+        "result": "14"
+    },
+    {
+        "expression": "2 +- 3 * 4",
+        "result": "-10"
+    },
+    {
+        "expression": "10000 / 3",
+        "result": "3333.33333333333"
+    },
+    {
+        "expression": "2 + 2",
+        "result": "4"
+    },
+    {
+        "expression": "2 + 3 * 4",
+        "result": "14"
+    }
+]
